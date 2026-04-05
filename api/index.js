@@ -6,6 +6,13 @@ const app = express();
 app.use(express.json());
 
 // ==========================================
+// 0. HALAMAN UTAMA (ROOT URL)
+// ==========================================
+app.get('/', (req, res) => {
+  res.send('Payment Gateway Central API is Running 🚀');
+});
+
+// ==========================================
 // 1. SETUP KONEKSI MONGODB (SERVERLESS OPTIMIZED)
 // ==========================================
 const MONGODB_URI = process.env.MONGODB_URI;
