@@ -1,0 +1,14 @@
+{
+  "name": "central-payment-api",
+  "version": "1.0.0",
+  "description": "Payment Gateway API Node.js",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "express": "^4.19.2",
+    "mongoose": "^8.3.0"
+  }
+}
